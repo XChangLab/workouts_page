@@ -6062,5 +6062,37 @@
 "elevation_gain": 8.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21149953133,
+"name": "\u957f\u5174\u98de\u4e91\u53e4\u9053",
+"distance": 11481.3,
+"moving_time": "3:25:19",
+"type": "Hike",
+"start_date": "2026-11-28 02:56:33+00:00",
+"start_date_local": "2026-11-28 10:56:33",
+"location_country": "\u7164\u5c71\u9547, \u957f\u5174\u53bf, \u6e56\u5dde\u5e02, \u6d59\u6c5f\u7701, \u4e2d\u56fd",
+"summary_polyline": "_l}|De{{yUe@DmDc@[yA}@mAmDoAWUUu@DmCc@uA?[TgA@q@e@uAmAiAw@iBcCmBsAoBkAcA_BsCu@Y{AeAaB}Ao@{Bw@iAyAqCWs@iAsAu@oBsAiAmAk@i@w@_A}@m@mAs@s@e@}@c@qBiA_BQgCP}Al@aD\\m@b@g@Hi@\\aAh@e@BD?KC@JGCEJ]j@}@G]@g@G]L[RQD[B}@I{@H_@?_AI_@EsAOWu@i@DQIc@C{@FAGWRa@FBD[F@AON_@C?LKFm@CIFCGEEW?]`@UEU@GF@AILUB]CABi@GCV[Ni@EADASKEQI?Y_@M[]WYKm@k@g@QOF_A_Bk@e@Ly@?cAZa@BqBZqBHOCEp@QH]CSZS|@F`AZHABOPEDM^Td@h@XATHz@Ox@@BGd@Mh@]RYh@M`Cj@V\\\\DHLXC|@h@hAX`@KrCJf@YXmAHKrCs@x@D`AZrAHz@x@NRhAf@pA[d@]x@iA\\Kj@DfAQh@Df@Kt@@b@[TER[XO~@PTVXWn@KFKEQ[m@Ks@q@gBFOKc@DgAt@qBj@}@LcA^m@L?BOXEdBiAh@EJK?Ip@e@l@{@f@wALM~@]x@sAHi@F?HOTeAPY?a@ScAb@eCCMTw@Xg@hAq@DKX?HMCO]@FIG@EQO?KHCP@WOK@IBHf@E@FEQ@LEA^m@Gq@CdAQTUF\\?]LTGLHFNAEALM_@JFFTZGG^a@HjA[t@_AjCwBjAq@hDeBh@c@dBe@p@Iz@@xBTfAV`By@bAoAVKzAFzBW`Dx@CtCShDJpAI~B?fCIfA[dAi@fCAdDG`ADVLR~@r@T^b@PDR`ALh@NZ@l@Xb@`@p@NXh@PD^\\j@BFJCJF?H\\Il@RHBJNGXDLPGTFBGb@RBANBZVA?NMZSNNH?H[r@l@^F`Al@Lz@r@x@NJRXHr@p@RFRVz@d@rBt@v@BtAn@|@`Ax@bARHn@FTNb@jAv@x@^tAdAbBrBnAnAb@LNGdA@f@VlAGjBJ@FQG@AGFKB`@ZEXf@RF?LGQP?i@ENHSTBV@c@Mq@m@@CFFfCCf@eA`H`@rDCrCJ\\lApBTdAEzCdAbFE|@_@fBKhBRnAj@zAfB|J",
+"average_heartrate": 98.7,
+"average_speed": 0.932,
+"elevation_gain": 674.0,
+"source": "strava",
+"streak": 1
+},
+{
+"run_id": 21153454486,
+"name": "Evening Ride",
+"distance": 7925.9,
+"moving_time": "0:26:33",
+"type": "Ride",
+"start_date": "2026-11-28 11:41:57+00:00",
+"start_date_local": "2026-11-28 19:41:57",
+"location_country": "\u5f90\u8679\u5317\u8def, \u5c0f\u95f8\u9547, \u7530\u6797\u8857\u9053, \u5f90\u6c47\u533a, \u4e0a\u6d77\u5e02, 200030, \u4e2d\u56fd",
+"summary_polyline": "wwj}D{|adVNd@j@lADVSl@e@`@yC~AkCdBi@b@OHFJ?HCB?t@bAlDFr@Rp@@Tz@rD~@jDTzAf@jBVdBBn@V~@p@xCtAbH^xAb@hC`@|AdFtTRtAXpCBh@NhBRvAn@nF^`FHj@?n@p@xEVhA^vAbAnC`@vAP\\N`@x@pCVn@|@pCpBnFj@hBnBhFpAxE@^DZdBjEfAnD?NCFSPcBdAi@d@]NIx@s@QE@gBbAwEzC{HtEaFfDkDtCwBrBWPcEjDq@d@y@b@qA|@]DuFjDqFnCORe@\\_@PODmBhA}@d@gBdAuC|AqDvBiC~AoC|A{A~@aAbAi@|@_@dAQv@s@xG_Dh[UrBUR_GcBqGmB{@_@gCuAiAm@YGG?G@OH_@|@i@`BsCxKqD~MSFUBEBUAoAL{@N_AXeAJeC`@c@R_@d@EP[dHCpAGjAGrC",
+"average_heartrate": 108.3,
+"average_speed": 4.975,
+"elevation_gain": 5.0,
+"source": "strava",
+"streak": 1
 }
 ]
