@@ -6110,5 +6110,21 @@
 "elevation_gain": 244.0,
 "source": "strava",
 "streak": 2
+},
+{
+"run_id": 21189501915,
+"name": "MyWhoosh - 4 x 10 Min Strength Efforts",
+"distance": 25630.0,
+"moving_time": "1:03:33",
+"type": "VirtualRide",
+"start_date": "2026-12-01 13:11:36+00:00",
+"start_date_local": "2026-12-01 21:11:36",
+"location_country": "E17, Ottergemse Dries, Gent, \u6839\u7279, Gent, \u4e1c\u5f17\u5170\u5fb7\u7701, \u5f17\u62c9\u8292\u5927\u5340, 9000, \u6bd4\u5229\u65f6;\u6bd4\u5229\u6642",
+"summary_polyline": "_fkvHcrwUpBwONiARq@\\e@xM_LHM@S_Is[iH{X{EsQKIYRuIfI}BrB[Pi@Nk@By@Kg@Wq@m@a@i@S_@c@iAQ}@o@qF]eC}@kFu@cCgAaCwDqGyJqO}BkCkAgAs@cAw@o@gAgBg@m@yAoA}AaBcCyBaAg@sEeBaGcDcD}Am@SiAKkANwDjBoBj@{@Fy@EwAc@s@i@iAoAmQoUeAcAq@a@oA_@q@K_CGkALkAXiA\\iAf@oBtAoBxBeFhHgAjCU`Ag@vCYpBMvA[fFWfCMhDOjB@jBLfFDh@Jb@~@bBz@lCr@bELbB\\zHThLThB`@tAdAlB`BfD|@`AjFxCtEdC^L^@r@UzEaCdE}Bx@s@`@q@|CqHd@y@l@e@jPaJlBy@z@Gx@LpAh@t@d@VVh@v@bAvBxJxUjBfEPf@Jn@Bp@Gp@Oj@_@t@{PtSIRBTtEnM|FvRTd@X^x@p@zG|DdGbD`JlENFL?Lk@pFa`@z@gFPk@Ta@NG^Cj@N~NnF\\RV\\Ph@Dn@?hASpCgCxWEn@?`BL~APbAlAlFhCfKHRLBrM_Ld@m@\\uAbFaa@Jo@Ng@p@w@nMwKBU{Kwc@aHcXkCoJMCcKpJ}BjBm@R}@?m@Oy@g@u@y@q@{A[yAy@{GkAqHs@cCoAqCwBuDoD}FwGaKsB}BgAcAq@cAy@q@sAwBk@k@mAaAoBuBuAoAiAq@cE}AgAg@uDwB_D}A_Aa@o@OiAAs@LsExBwA^wABuAY[Os@i@aBkB_P{Sm@q@gA{@mAe@kAUgBGkAHcB^aBh@{Ax@_Ar@{A~AuDdFeA~Ao@rAk@lBg@rCe@lDa@lGWrCM`DOpBHjGDlAFh@Vr@p@lAt@zBl@|CP~ALfB\\jJNdIRjBXdA`AfBdBtDZb@`@^vEpCrFvC`@Ld@?bEkBdH}Df@i@PYbD}Hd@y@VWrOsIjB_Ax@WZEx@Fx@Tv@\\p@h@`AnAnBjEtHzQ`CpFNf@Jn@?r@Gn@[|@U`@}PvSCTfFxNrFbRd@r@x@t@pGvDfFpCtKjFJFJAJe@tEi\\~@gGb@yB\\q@ZKh@DlPhGVVVx@Dj@?dAKxAmCbYGbA?lBJ~@RnArA~FfC`KFNJAvMcLh@u@R{@~Eo`@X_BN_@\\a@|MeL@OAMm@aC",
+"average_heartrate": 113.9,
+"average_speed": 6.722,
+"elevation_gain": 274.0,
+"source": "strava",
+"streak": 1
 }
 ]
