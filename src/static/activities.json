@@ -6126,5 +6126,21 @@
 "elevation_gain": 274.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21230802820,
+"name": "Morning Ride",
+"distance": 8709.3,
+"moving_time": "0:22:32",
+"type": "Ride",
+"start_date": "2026-12-04 22:06:49+00:00",
+"start_date_local": "2026-12-05 06:06:49",
+"location_country": "\u798f\u6cc9\u8def, \u65b0\u6cfe\u9547, \u957f\u5b81\u533a, \u4e0a\u6d77\u5e02, 200335, \u4e2d\u56fd",
+"summary_polyline": "_hn}DeducVp@Id@AvE]d@FR?r@OnBUhEW`@Gd@CPBLJDP?RI~@UjEEbBGd@Af@FfAPl@LRZXPL^PnA\\b@BT?hASrBSp@M`AIvCOtDYr@CxB@FB@FBtAFl@FlABLLTRNFFHVJpEDVN\\FDF@h@?nCEpAGjDCn@DrAX`@R`@`@LTz@rAVh@DBLXh@v@\\z@Jl@DdDHbP@PBFTNf@JV@~@B`@Eb@AXB`B?pBF~CG|@?`CIfBUlAW~@W|@_@|CeAHAH@FBDFFbCD\\Vb@RNf@J|ADvAEpBCrBKh@Kd@S~AcAp@YjAm@`AWhAc@d@WD?xChEvFrHXb@^t@l@t@d@b@hBdCd@p@Rb@jA`B|@|@jDpFNXPv@LVt@nAh@^b@l@Xr@lCjEJZTd@PTn@t@r@hAjCzEdCtDz@zAd@~@Th@hAbDd@|@h@~AXjA|@hCH^Rb@Fb@v@dCh@vBPlARlBFjDChAOdCMnAo@vDo@nBiBvDWt@}@rBWx@i@nA}@|Cw@rDKtBo@hIMn@Cv@KhBSxB[jEEnCDz@DtBC|AsAbQKt@c@z@EX?\\L`A?ZQ|CMl@Q|C@NHDHAXOHIFc@F}AFUHCVAXDd@M?B",
+"average_heartrate": 105.2,
+"average_speed": 6.442,
+"elevation_gain": 16.0,
+"source": "strava",
+"streak": 1
 }
 ]
