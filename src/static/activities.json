@@ -6206,5 +6206,21 @@
 "elevation_gain": 206.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21353720985,
+"name": "Evening Ride",
+"distance": 19236.3,
+"moving_time": "1:02:01",
+"type": "Ride",
+"start_date": "2026-12-15 11:59:56+00:00",
+"start_date_local": "2026-12-15 19:59:56",
+"location_country": null,
+"summary_polyline": "",
+"average_heartrate": 117.6,
+"average_speed": 5.17,
+"elevation_gain": 0.0,
+"source": "strava",
+"streak": 1
 }
 ]
