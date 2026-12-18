@@ -6222,5 +6222,21 @@
 "elevation_gain": 0.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21377418136,
+"name": "MyWhoosh - IntervalCoach - Endurance + Tempo Pushes",
+"distance": 26744.3,
+"moving_time": "0:55:15",
+"type": "VirtualRide",
+"start_date": "2026-12-17 12:38:07+00:00",
+"start_date_local": "2026-12-17 20:38:07",
+"location_country": "\u0628\u0634\u062a\u0641\u064a\u0646, Bchetfine, \u0642\u0636\u0627\u0621 \u0627\u0644\u0634\u0648\u0641, \u9ece\u5df4\u5ae9\u5c71\u7701, 1508, \u9ece\u5df4\u5ae9",
+"summary_polyline": "umvlEah}wECxI_@bBmA|CQpAX|BlAjBxAb@fT?`@Uz@qAvDCbBBx@nAf@VfD?t@c@NiA?mFc@k@E_@h@{@AeFKm@c@UeD?yCzBwCf@uD[gCuAuAcBo@wAe@oBSyCJuDf@qBdAgCKkFk@a@gGAK]?sGM]qGOaAc@Mi@Dk@Va@zA_@`\\F|@p@\\hA@`NLbBb@nA|AtB`BlBbAf@rAL`KDx@\\l@v@NfACn`@W`@a@Le@KUYGkF]{@{EKs@s@GiGYi@cEC}C`C{B\\sDUgCkAsAyAaAkBu@uEEsCLwA`@eBjAyCA_EMo@s@[}N?gA\\[pAFxAdBnHTxBAfSa@fBsAfDKdAL`Bz@jBr@j@bAT~S?j@Wf@_A^SbG?dBjB~C?v@UZqA?wFi@u@Dc@b@e@CyFYm@_ECsCxByA^aBD}BSqAc@uAcAqAcBeA}C]wFZaD|AcEEmFm@i@sGMA}GYm@eGIeAg@GcATg@t@]|@G~Y?r@Fl@`@h@xA@dNLxAb@vAtAjB`BlBnAn@fBNnJDx@^h@x@LhA?h_@Ij@[XaAEYq@?iEOw@s@WyD?s@y@AwFa@w@sDCkCrBmCl@sDQiCgAiAkAeAeBm@yBUkB@{Eb@yBlAwCGqFSWi@K_O?eA^YfBTfB~A|GNhBChSmB|FQzAXrBt@tA~@n@v@JzS?\\KdA{AfGC\\JdAxA`DDdAYVuAAuFg@s@h@iACyF[k@aEAiAfA{Az@gAVaBB}BUsAc@aBsAaAwAk@qAa@oBSsEf@}DpAgDGkFo@e@iGCGoHO_@sGOcAi@EaATe@r@_@z@GrZ?l@Ln@j@\\jAJpPZpAxApBfBxBnAn@fBNnJDx@\\h@x@NhA?j_@Ij@[XaAEYq@?iEOw@s@WyD?q@y@CwFa@w@sDCkCrBmCl@sDQiCgA_BgBw@{Ae@gBUmBEsCNgBj@}B|@sB?_EQ}@s@U_O?eA`@YfBTfBvA~FVhC?bRSxA}AfEQ`AJ`Bt@nB|@t@`ATjS?v@Op@iA\\Q~F?`BfBdDB|@YVgA?yFi@}@h@mAC{F[c@aEC{C~BqAZgBBqBScBm@sAgAmAeB}@uC[sFf@_EpAeDCaFSc@a@OeGAIqHQ_@oGMo@QY_@Ay@f@u@jAWdC?",
+"average_heartrate": 88.7,
+"average_speed": 8.068,
+"elevation_gain": 109.0,
+"source": "strava",
+"streak": 1
 }
 ]
