@@ -6238,5 +6238,21 @@
 "elevation_gain": 109.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21406175750,
+"name": "Lunch Cangye Space Ride",
+"distance": 85388.3,
+"moving_time": "3:26:06",
+"type": "Ride",
+"start_date": "2026-12-20 04:08:42+00:00",
+"start_date_local": "2026-12-20 12:08:42",
+"location_country": "\u534e\u6c0f\u5927\u836f\u623f(\u798f\u6cc9\u8def\u5e97), 401\u53f7, \u798f\u6cc9\u8def, \u65b0\u6cfe\u9547, \u957f\u5b81\u533a, \u4e0a\u6d77\u5e02, 200335, \u4e2d\u56fd",
+"summary_polyline": "chn}DgducVtXiBPd@i@pOh@rAvCnA`ReBdGK^jFr@pAJjEPt@bALnJ_@jCZtAbApDdGVdAJnVRTnPBfGUxDu@jGsBVVFbDb@f@vCPfEG~CWnEiCfFgBf]~e@hClFnAnAlEdInJdOdCvEtG`R|BdJZ|DBbE]nEi@nAUpC}E~KuChJk@`EyBzXOvDFxHuA~Qs@zBL`C{@bMgD~bA_@lESbOT|Ez@nEzB|GbUny@dZ`eAtDjHnS`ZfRz^~ElKzKrYxCvIpAbFzAvJv@jOU|O_AtX{Dxo@@lHp@rMKf@FrAVX`ACR_@nMe@tEi@nCq@rJeE~FwAd@LyAjUP|SUpOHvD~B`ZzB`RbD~Rt@nB|@tAbAz@bBv@hDTjCk@tIuDpDeDhCmEbAoDj@wFHmCWsE{Lc{@{@uAy@c@wCM}GLc@q@?aFXcCb@kAjDgFh@oBLaBU_GPo@hXv@xFb@jNzCr^lKdDl@dEZlHPnFOp]sCjb@oDj`A{ItMwA|XeErGk@fHG`FRl\\lCNNcEdTgAbK_@`OKpYf@`Gf[nyBx@pHHjT]tpBL~BEnd@LzH~b@deGc@jdAQlIFrEbNtwBtBpa@qDzg@KjAUR{`@c@iKx@_@SkAeHsFyOeBZkNbH[IQcBGHL`Ab@`@rIiEpFyBd@j@nEzMlAjHXb@tHg@`e@p@\\i@rDie@PuCEiCqQ{sCMiOJw\\LiTRg@Q}BNiQQwDiDwa@i]{xEWsNJga@LaATcdCo@mIiHuf@_@g@q@MgGhA{BJuEe@mAa@eBgA}BcCiMwR]sAaAMkDyBoEsA}C_@mIImKBwC_AcCqBeBsDg@uD@mCpAyMGgFYiDkAqF}Mka@aB_GcAqG}@qOc@y@uB@mtAbMUWOkBkFar@[aA{@{@u@WsM_@o_@m@eo@gDJkEAeCY{ENaIZyBZcMKi@pAc\\v@yIJmD_PiFeViDaCGiTzASMQeCW_N]cHYcAa@iAsF|ASWiNw{AsC}VsG_y@m@aBwCwBgCyHD_Av@aCFu@Gu@cAwBIaAlAuGJoFmBeOuC}PqLcj@oUu_Ac@QkVnQqNg\\wIaRyA_CIiAl@_DIyAjBmF|CmGj@wBt@wGFaFUgE_AqEyK_[c_@om@_Yc`@qAIiHtCkC|AsMT]s@AcEUSy@HcInCsC^iVPOa@QgUa@qBqDcFoCkBqAUmMT]eFq@w@QuFmECqJn@}Gz@o@GeBm@}@uAE}Ah@eM_@o@oXbB",
+"average_heartrate": 145.0,
+"average_speed": 6.905,
+"elevation_gain": 214.0,
+"source": "strava",
+"streak": 1
 }
 ]
