@@ -6286,5 +6286,21 @@
 "elevation_gain": 4.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21495232218,
+"name": "Phnom Bakheng Hike",
+"distance": 2500.8,
+"moving_time": "0:39:11",
+"type": "Hike",
+"start_date": "2026-12-28 10:06:37+00:00",
+"start_date_local": "2026-12-28 17:06:37",
+"location_country": "\u1795\u17d2\u179b\u17bc\u179c\u178a\u17c6\u179a\u17b8, \u66b9\u7c92\u5e02, \u179f\u17c0\u1798\u179a\u17b6\u1794, \u66b9\u7c92\u7701, 171253, \u67ec\u57d4\u5be8",
+"summary_polyline": "iz|pAa_|xRIh@@PCXCD]P}@dAQLGJ?h@?BK?HRE\\u@pBAd@@pAAh@EV?x@Qb@EP?NJj@BTTdATl@HJFBH?LNHDHA\\OVEPENMNERQl@OPOXOLSFSJO@s@BMA{@BMA]IIEDBC@@CC?KE_@GO?KWSUEUMM@IT?j@CZJ@TJF?E@@RCJ]QI@KFHCBK?BEC?AAB@??CBNDCH?DNELCEUCAIE@A@AP@HL?@BQEAQ?[CCAMBCBIz@b@BMEQGBGGELDC?G?@PFBXAJ_@M@]CCBe@E_@LId@@^HRTDJLt@Dn@EVCh@B|@ALIPUZMJ_@T[BQFk@f@IDg@F]Pe@SOGI?CC?OOWE[Sw@Ic@?OC]DUNWB_@Ew@BYB_CHi@b@cAJe@@KA_@@OBMDGTSXa@NKDMJGTIHOBKFq@?YNYAA@@@C?BCC@?C@@CBFACD??BI@F@?C",
+"average_heartrate": 103.2,
+"average_speed": 1.064,
+"elevation_gain": 63.0,
+"source": "strava",
+"streak": 1
 }
 ]
