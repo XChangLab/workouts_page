@@ -6318,5 +6318,21 @@
 "elevation_gain": 178.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21532231583,
+"name": "Afternoon Run",
+"distance": 6008.3,
+"moving_time": "0:38:24",
+"type": "Run",
+"start_date": "2026-12-31 10:11:13+00:00",
+"start_date_local": "2026-12-31 17:11:13",
+"location_country": "\u179a\u17bb\u1780\u17d2\u1781\u179c\u17b7\u1790\u17b8 \u1796\u17d2\u179a\u17c7\u179f\u17b8\u17a0\u1793\u17bb, \u66b9\u7c92\u5e02, \u179f\u17c0\u1798\u179a\u17b6\u1794, \u66b9\u7c92\u7701, 171201, \u67ec\u57d4\u5be8",
+"summary_polyline": "}trpAqm|xRIKMCu@C{AQsDUeC[U@_@GY?IEAMIGw@TKBKAq@MO@eBQKCYQ?DMDy@IE@c@Ii@EmASsBKa@I{COa@IcAG]Gk@Aa@GY?q@I_ACaAOg@AsBS[AYGe@AmD]m@Ac@E[?eBU[?YGc@AyBWc@?_@Ge@AuAQK?YCaAg@KCo@IIKEAK@WJq@HUG_@[a@K_CMSEy@?k@MQ?i@EOCWAiBUg@AuAQi@EQ?SCm@Ci@Is@A{@My@Ci@Ku@E[BeA[UAa@By@C]Km@?m@KkAI[GYCOEy@I_@?WD_@KQA_@SI?[B_@IW@IAQOUGeAA]OO@SHWBo@WY@a@Fk@WI?SH_AO]K[BS?m@OSBc@Eu@?k@Qg@Eq@Oy@Fo@AgB_@M?kAYM?a@DYFKAKAWQKAk@N_A?g@]y@Ea@OYGMGa@Ay@QY?YGk@A{@S_@Ce@y@]Y_@?MCIKvAvCPk@HET?tAV^D^A`APh@Bd@Jj@Tx@DTRDBZ?PBXAFARIPCNDLLPBR?~@Il@HfAVp@Fn@NZ?d@KR?b@Nr@Jf@Nj@@^Fj@EZLp@Ab@LT?^H`@CRDRLH@f@MF?ZH^RPATKRAZHbADRBVRf@?VFb@CNBNL^BPFn@?l@Dl@J\\@j@Jr@DLDZDh@?XJ`AFT?d@EjAXJATD|BNf@Jt@@v@F|@HNDVCLBL?t@HZ@x@JRDd@@hBVn@@j@Lh@?",
+"average_heartrate": 141.4,
+"average_speed": 2.608,
+"elevation_gain": 15.0,
+"source": "strava",
+"streak": 2
 }
 ]
